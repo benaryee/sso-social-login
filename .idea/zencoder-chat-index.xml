@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project version="4">
-  <component name="ai.zencoder.plugin.chat.index">
-    <option name="chatMetadata" value="{&quot;6b316a9d-7fd4-4a85-a706-d3580a8d4da1&quot;:{&quot;id&quot;:&quot;6b316a9d-7fd4-4a85-a706-d3580a8d4da1&quot;,&quot;title&quot;:&quot;Google OAuth Client ID Fix&quot;,&quot;createdAt&quot;:1756381529589,&quot;updatedAt&quot;:1756381744736,&quot;isAgent&quot;:true,&quot;isNameGenerated&quot;:true,&quot;messageCount&quot;:4,&quot;lastMessagePreview&quot;:&quot;**Applying proposed changes**\n\nThe user instructed me to \&quot;Apply,\&quot; which means I need to modify the ....&quot;}}" />
-  </component>
-</project>
